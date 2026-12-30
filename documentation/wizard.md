@@ -16,7 +16,7 @@ Then create your App ID
 
 You also need to define your Provisioning Profiles
 
-![Mac App Store Proisioning Profile](wizard/provisioning.png)
+![Mac App Store Provisioning Profile](wizard/provisioning.png)
 
 In addition to the Mac App Store Provisioning Profile, setup a Mac App Development Provisioning Profile in a similar fashion.
 
@@ -34,7 +34,7 @@ Set the project options. Bundle Id can be changed later on.
 
 ![Project options](wizard/bundleid.png)
 
-Ajust the Bundle Id later on to match you the one you have created at [developer.apple.com](https://developer.apple.com)
+Adjust the Bundle Id later on to match the one you have created at [developer.apple.com](https://developer.apple.com)
 
 ![Project options](wizard/bundleid2.png)
 

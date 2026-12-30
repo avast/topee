@@ -39,7 +39,7 @@ app.get('/historyback.html', (req, res) => res.send(`
 <head><script>console.log(document.referrer); var doGoBack = !history.state; history.replaceState(true, document.title, location.href); if (doGoBack) history.back();</script>
 </head>
 <body>
-back supressed, <a href="/">start over</a>
+back suppressed, <a href="/">start over</a>
 </body>
 </html>
 `));

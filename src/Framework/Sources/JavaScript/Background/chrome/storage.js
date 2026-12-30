@@ -66,7 +66,7 @@ function storage(storageArea) {
                 keysToFetch = getAllKeys();
             } else {
                 console.log('storage.get keys:', keys);
-                throw new Error('storage.getinvalid type of argument: ' + typeof keys);
+                throw new Error('storage.get: invalid type of argument: ' + typeof keys);
             }
             const result = {};
             for (const key of keysToFetch) {
@@ -162,7 +162,7 @@ function sessionStorage() {
                 defaults = keys;
             } else {
                 console.log('storage.get keys:', keys);
-                throw new Error('storage.getinvalid type of argument: ' + typeof keys);
+                throw new Error('storage.get: invalid type of argument: ' + typeof keys);
             }
             const result = {};
             for (const key of keysToFetch) {

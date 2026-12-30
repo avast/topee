@@ -110,7 +110,7 @@ class PageRegistryTests: XCTestCase {
             }
         }
 
-        // Unfortunatelly tab IDs get mixed
+        // Unfortunately tab IDs get mixed
         XCTAssertEqual(tab1IdStart, tab2.id!)
         XCTAssertEqual(tab2IdStart, tab1.id!)
     }

@@ -69,7 +69,7 @@ class PageRegistry<Page: Equatable> {
             return nil
         }
 
-        // Match by referrer (+ history lenght check)
+        // Match by referrer (+ history length check)
         if referrer != "" {
             if let i = recentlyByedPages.index(where: { $0.url.hasPrefix(referrer) }) {
                 let match = recentlyByedPages[i]

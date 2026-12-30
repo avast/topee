@@ -132,7 +132,7 @@ describe('iframe message', function () {
 
     body('does not leak callback listeners', async function () {
         var realRandom = Math.random;
-        Math.random = function () { return 0.001; }  // supress the random number generator, so that the leaked listeners manifest
+        Math.random = function () { return 0.001; }  // suppress the random number generator, so that the leaked listeners manifest
 
         var message = {
             type: 'callbackornot'
