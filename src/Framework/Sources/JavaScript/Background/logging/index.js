@@ -46,7 +46,7 @@ function captureConsole () {
 
 function captureErrors () {
     function onError (error) {
-        if (!event.error) {
+        if (!error.error) {
             // We don't have full error so let's only log message
             console.error.call(console, error.message);
             return;

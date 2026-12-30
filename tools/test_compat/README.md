@@ -30,7 +30,7 @@ When the old MacOS is not available
 
 You can run the verification in an old node.js,
 that does not necessarily 100% match the desired old MacOS engine,
-but it is an OK aproximation that should suffice for most cases.
+but it is an OK approximation that should suffice for most cases.
 
 Install Docker.
 

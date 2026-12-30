@@ -28,7 +28,7 @@ Detailed setup instruction with pictures are available at [wizard.md](documentat
 - Add a resource to your Appex pointing to `Carthage/Build/Mac/Topee.framework/Resources/topee-content.js`
 - Make sure the `topee-content.js` script is referenced in the plist of your appex under: `NSExtension / SFSafariContentScript` and appears as the first script in the array
 - Add a subclass of `TopeeSafariExtensionHandler` and reference your background script in the `NSExtension / TopeeSafariBackgroundScript` attribute like shown in the snippet below
-- Make sure the the plist entry: `NSExtension > NSExtensionPrincipalClass` of your appex plist points to `$(PRODUCT_MODULE_NAME).SafariExtensionHandler` where `SafariExtensionHandler` is the name of your `TopeeSafariExtensionHandler` subclass
+- Make sure the plist entry: `NSExtension > NSExtensionPrincipalClass` of your appex plist points to `$(PRODUCT_MODULE_NAME).SafariExtensionHandler` where `SafariExtensionHandler` is the name of your `TopeeSafariExtensionHandler` subclass
 
 See [xcode.md](xcode.md) for more details.
 
@@ -39,7 +39,7 @@ Content scripts are listed in Info.plist as [specified](https://developer.apple.
 Make sure to list Topee API (topee-content.js) as the first one.
 Content scripts are injected when document starts loading by default. `src/Framework/Scripts/run-at-document-end.sh` preprocesses them at build time to run when document body already exists.
 
-Background scripts are also listed in Info.plist in the same manner as content scripts, under SFSafariBackgroundScript key.
+Background scripts are also listed in Info.plist in the same manner as content scripts, under TopeeSafariBackgroundScript key.
 topee-background.js should not be listed, but place it into the Appex resources.
 
 Injected iframes from web accessible resources need to reference topee-iframe-resources.js.

@@ -41,7 +41,7 @@ open class TopeeSafariExtensionHandler: SFSafariExtensionHandler {
         self.setupBridge()
     }
 
-    /// override to use custom perameters to setup the `bridge` via
+    /// override to use custom parameters to setup the `bridge` via
     open func setupBridge() {
         bridge.setup()
     }

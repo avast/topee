@@ -286,7 +286,7 @@ public class SafariExtensionBridge: NSObject, SafariExtensionBridgeType, WKScrip
         }
     }
 
-    /// Handles messages from the brackground script(s).
+    /// Handles messages from the background script(s).
     public func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
         assert(Thread.isMainThread)
         if message.name != MessageHandler.log.rawValue {

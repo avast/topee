@@ -430,7 +430,7 @@ for(const area of STORAGE_AREAS) {
             })
         });
 
-        it('cleares all keys i.e. storage.clear()', function (done) {
+        it('clears all keys i.e. storage.clear()', function (done) {
             const key = randomString()
             const value = randomString()
             storageArea.set({ [key]: value })

@@ -89,7 +89,7 @@ describe('background chrome.runtime.sendMessage', function () {
             if (message.type === 'test.backgroundRequestResponse') {
                 chrome.tabs.sendMessage(sender.tab.id, {type: 'test.backgroundRequestResponse.request' }, {}, function (message) {
                     if (message === 'test.backgroundRequestResponse.response') {
-                        // Let content script know that sendMessage callback has been called successfuly
+                        // Let content script know that sendMessage callback has been called successfully
                         chrome.tabs.sendMessage(sender.tab.id, {type: 'test.backgroundRequestResponse.success' }, {});
                         chrome.runtime.onMessage.removeListener(testListener);
                     }
